@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "dependencies": {
     "coffee-script": "^1.10.0",
-    "del": "^2.0.2",
+    "del": "^9.0.0",
     "gulp": "^3.9.0",
     "gulp-concat": "^2.6.0",
     "gulp-data": "^1.2.0",
