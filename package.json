@@ -9,7 +9,7 @@
     "gulp-data": "^1.2.0",
     "gulp-markdown": "^1.1.0",
     "gulp-run-sequence": "^0.3.2",
-    "gulp-template": "^3.0.0",
+    "gulp-template": "^6.0.0",
     "gulp-watch": "^4.3.5",
     "gulp-webserver": "^0.9.1"
   },
